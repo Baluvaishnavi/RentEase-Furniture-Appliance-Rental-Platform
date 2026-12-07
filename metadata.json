@@ -1,0 +1,6 @@
+{
+  "name": "RentEase",
+  "description": "Flexible monthly furniture and appliance rental platform for urban students and professionals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
