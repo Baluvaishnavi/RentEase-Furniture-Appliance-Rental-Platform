@@ -1,0 +1,28 @@
+{
+  "name": "react-example",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node server.js",
+    "build": "vite build",
+    "start": "NODE_ENV=production node server.js",
+    "preview": "vite preview",
+    "clean": "rm -rf dist",
+    "lint": "node --check server.js && node --check server/auth.js && node --check server/helpers.js && node --check server/store.js && node --check server/pricingAi.js && node --check server/routes/public.js && node --check server/routes/auth.js && node --check server/routes/customer.js && node --check server/routes/admin.js && node --check shared/pricing.js && node --check vite.config.js && node --check src/lib/api.js"
+  },
+  "dependencies": {
+    "@google/genai": "^3.7.0",
+    "@tailwindcss/vite": "^4.3.3",
+    "@vitejs/plugin-react": "^6.1.1",
+    "dotenv": "^17.2.3",
+    "express": "^4.21.2",
+    "lucide-react": "^0.546.0",
+    "mongodb": "^7.9.1",
+    "react": "^19.0.1",
+    "react-dom": "^19.0.1",
+    "tailwindcss": "^4.3.3",
+    "vite": "^8.3.0",
+    "vite-plugin-pwa": "^2.0.0"
+  }
+}
